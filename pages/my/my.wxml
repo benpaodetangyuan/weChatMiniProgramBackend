@@ -1,0 +1,19 @@
+<!--pages/my/my.wxml-->
+<view class="my">
+  <view class="login">
+    <image class="img" src="/images/login.png" />
+    <navigator url="/pages/login/login">
+      <button type="default" open-type="getRealtimePhoneNumber">去登录</button>
+    </navigator>
+  </view>
+  <view class="menu">
+    <view class="item">
+      <image class="img" src="/images/feedback.png" />
+      <text class="title">问题反馈</text>
+    </view>
+    <view class="item">
+      <image class="img" src="/images/aboutUs.png" />
+      <text class="title">关于我们</text>
+    </view>
+  </view>
+</view>
